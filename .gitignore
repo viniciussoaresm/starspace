@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Miscellaneous
 *.class
 *.log
@@ -44,6 +44,7 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+<<<<<<< HEAD
 =======
 # See https://www.dartlang.org/guides/libraries/private-files
 
@@ -67,3 +68,5 @@ doc/api/
 *.js.deps
 *.js.map
 >>>>>>> c2a0c6d (Initial commit)
+=======
+>>>>>>> c446a9a (Splash / Escolha de tema)

@@ -5,6 +5,7 @@ packages:
     dependency: transitive
     description:
       name: _fe_analyzer_shared
+<<<<<<< HEAD
       sha256: "5b7468c326d2f8a4f630056404ca0d291ade42918f4a3c6233618e724f39da8e"
       url: "https://pub.dev"
     source: hosted
@@ -17,10 +18,16 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.3.66"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "21.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   analyzer:
     dependency: transitive
     description:
       name: analyzer
+<<<<<<< HEAD
       sha256: "70e4b1ef8003c64793a9e268a551a82869a8a96f39deb73dea28084b0e8bf75e"
       url: "https://pub.dev"
     source: hosted
@@ -41,18 +48,30 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.0.9"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.5.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   args:
     dependency: transitive
     description:
       name: args
+<<<<<<< HEAD
       sha256: d0481093c50b1da8910eb0bb301626d4d8eb7284aa739614d2b394ee09e3ea04
       url: "https://pub.dev"
     source: hosted
     version: "2.7.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.1.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   async:
     dependency: transitive
     description:
       name: async
+<<<<<<< HEAD
       sha256: "758e6d74e971c3e5aceb4110bfd6698efc7f501675bcfe0c775459a8140750eb"
       url: "https://pub.dev"
     source: hosted
@@ -113,58 +132,121 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.2.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.5.0"
+  awesome_package:
+    dependency: "direct main"
+    description:
+      name: awesome_package
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "0.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   boolean_selector:
     dependency: transitive
     description:
       name: boolean_selector
+<<<<<<< HEAD
       sha256: "8aab1771e1243a5063b8b0ff68042d67334e3feab9e95b9490f9a6ebf73b42ea"
       url: "https://pub.dev"
     source: hosted
     version: "2.1.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.1.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   build:
     dependency: transitive
     description:
       name: build
+<<<<<<< HEAD
       sha256: "275bf6bb2a00a9852c28d4e0b410da1d833a734d57d39d44f94bfc895a484ec3"
       url: "https://pub.dev"
     source: hosted
     version: "4.0.4"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   build_config:
     dependency: transitive
     description:
       name: build_config
+<<<<<<< HEAD
       sha256: "4f64382b97504dc2fcdf487d5aae33418e08b4703fc21249e4db6d804a4d0187"
       url: "https://pub.dev"
     source: hosted
     version: "1.2.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "0.4.7"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   build_daemon:
     dependency: transitive
     description:
       name: build_daemon
+<<<<<<< HEAD
       sha256: bf05f6e12cfea92d3c09308d7bcdab1906cd8a179b023269eed00c071004b957
       url: "https://pub.dev"
     source: hosted
     version: "4.1.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.1.10"
+  build_resolvers:
+    dependency: transitive
+    description:
+      name: build_resolvers
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   build_runner:
     dependency: "direct main"
     description:
       name: build_runner
+<<<<<<< HEAD
       sha256: "39ad4ca8a2876779737c60e4228b4bcd35d4352ef7e14e47514093edc012c734"
       url: "https://pub.dev"
     source: hosted
     version: "2.11.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.12.2"
+  build_runner_core:
+    dependency: transitive
+    description:
+      name: build_runner_core
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "6.1.12"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   built_collection:
     dependency: transitive
     description:
       name: built_collection
+<<<<<<< HEAD
       sha256: "376e3dd27b51ea877c28d525560790aee2e6fbb5f20e2f85d5081027d94e2100"
       url: "https://pub.dev"
     source: hosted
     version: "5.1.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "5.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   built_value:
     dependency: transitive
     description:
       name: built_value
+<<<<<<< HEAD
       sha256: "7931c90b84bc573fef103548e354258ae4c9d28d140e41961df6843c5d60d4d8"
       url: "https://pub.dev"
     source: hosted
@@ -193,26 +275,58 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.3.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "8.0.6"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   characters:
     dependency: transitive
     description:
       name: characters
+<<<<<<< HEAD
       sha256: faf38497bda5ead2a8c7615f4f7939df04333478bf32e4173fcb06d428b5716b
       url: "https://pub.dev"
     source: hosted
     version: "1.4.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.1.0"
+  charcode:
+    dependency: transitive
+    description:
+      name: charcode
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.2.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   checked_yaml:
     dependency: transitive
     description:
       name: checked_yaml
+<<<<<<< HEAD
       sha256: "959525d3162f249993882720d52b7e0c833978df229be20702b33d48d91de70f"
       url: "https://pub.dev"
     source: hosted
     version: "2.0.4"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.1"
+  cli_util:
+    dependency: transitive
+    description:
+      name: cli_util
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "0.3.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   clock:
     dependency: transitive
     description:
       name: clock
+<<<<<<< HEAD
       sha256: fddb70d9b5277016c77a80201021d40a2247104d9f4aa7bab7157b7e3f05b84b
       url: "https://pub.dev"
     source: hosted
@@ -249,74 +363,135 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.1.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   code_builder:
     dependency: transitive
     description:
       name: code_builder
+<<<<<<< HEAD
       sha256: "6a6cab2ba4680d6423f34a9b972a4c9a94ebe1b62ecec4e1a1f2cba91fd1319d"
       url: "https://pub.dev"
     source: hosted
     version: "4.11.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "3.7.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   collection:
     dependency: transitive
     description:
       name: collection
+<<<<<<< HEAD
       sha256: "2f5709ae4d3d59dd8f7cd309b4e023046b57d8a6c82130785d2b0e5868084e76"
       url: "https://pub.dev"
     source: hosted
     version: "1.19.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.15.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   convert:
     dependency: transitive
     description:
       name: convert
+<<<<<<< HEAD
       sha256: b30acd5944035672bc15c6b7a8b47d773e41e2f17de064350988c5d02adb1c68
       url: "https://pub.dev"
     source: hosted
     version: "3.1.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "3.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   crypto:
     dependency: transitive
     description:
       name: crypto
+<<<<<<< HEAD
       sha256: c8ea0233063ba03258fbcf2ca4d6dadfefe14f02fab57702265467a19f27fadf
       url: "https://pub.dev"
     source: hosted
     version: "3.0.7"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "3.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   cupertino_icons:
     dependency: "direct main"
     description:
       name: cupertino_icons
+<<<<<<< HEAD
       sha256: ba631d1c7f7bef6b729a622b7b752645a2d076dba9976925b8f25725a30e1ee6
       url: "https://pub.dev"
     source: hosted
     version: "1.0.8"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.3"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   dart_style:
     dependency: transitive
     description:
       name: dart_style
+<<<<<<< HEAD
       sha256: a9c30492da18ff84efe2422ba2d319a89942d93e58eb0b73d32abe822ef54b7b
       url: "https://pub.dev"
     source: hosted
     version: "3.1.3"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.1"
+  dartz:
+    dependency: transitive
+    description:
+      name: dartz
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "0.10.0-nullsafety.2"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   fake_async:
     dependency: transitive
     description:
       name: fake_async
+<<<<<<< HEAD
       sha256: "5368f224a74523e8d2e7399ea1638b37aecfca824a3cc4dfdf77bf1fa905ac44"
       url: "https://pub.dev"
     source: hosted
     version: "1.3.3"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.2.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   ffi:
     dependency: transitive
     description:
       name: ffi
+<<<<<<< HEAD
       sha256: "6d7fd89431262d8f3125e81b50d3847a091d846eafcd4fdb88dd06f36d705a45"
       url: "https://pub.dev"
     source: hosted
     version: "2.2.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   file:
     dependency: transitive
     description:
       name: file
+<<<<<<< HEAD
       sha256: a3b4f84adafef897088c160faf7dfffb7696046cb13ae90b508c2cbc95d3b8d4
       url: "https://pub.dev"
     source: hosted
@@ -369,19 +544,31 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.4.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "6.1.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   fixnum:
     dependency: transitive
     description:
       name: fixnum
+<<<<<<< HEAD
       sha256: b6dc7065e46c974bc7c5f143080a6764ec7a4be6da1285ececdc37be96de53be
       url: "https://pub.dev"
     source: hosted
     version: "1.1.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   flutter:
     dependency: "direct main"
     description: flutter
     source: sdk
     version: "0.0.0"
+<<<<<<< HEAD
   flutter_cache_manager:
     dependency: transitive
     description:
@@ -390,38 +577,62 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.4.1"
+=======
+>>>>>>> c446a9a (Splash / Escolha de tema)
   flutter_mobx:
     dependency: "direct main"
     description:
       name: flutter_mobx
+<<<<<<< HEAD
       sha256: ba5e93467866a2991259dc51cffd41ef45f695c667c2b8e7b087bf24118b50fe
       url: "https://pub.dev"
     source: hosted
     version: "2.3.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   flutter_modular:
     dependency: "direct main"
     description:
       name: flutter_modular
+<<<<<<< HEAD
       sha256: "3f8042edd366838282fb29035a67902d134501ee7e38a5f893696695c5534cfb"
       url: "https://pub.dev"
     source: hosted
     version: "3.4.1+1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "3.2.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   flutter_modular_annotations:
     dependency: transitive
     description:
       name: flutter_modular_annotations
+<<<<<<< HEAD
       sha256: "65971655bdd30816a6a66651c801f4ceba6c8ba265f0866cc51ad038332c9a71"
       url: "https://pub.dev"
+=======
+      url: "https://pub.dartlang.org"
+>>>>>>> c446a9a (Splash / Escolha de tema)
     source: hosted
     version: "0.0.2"
   flutter_modular_test:
     dependency: "direct dev"
     description:
       name: flutter_modular_test
+<<<<<<< HEAD
       sha256: "703c977fd1032a16c61affe7624b7529330b89695645e0408e59a32852e34b7d"
       url: "https://pub.dev"
     source: hosted
     version: "1.0.4"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   flutter_test:
     dependency: "direct dev"
     description: flutter
@@ -436,14 +647,21 @@ packages:
     dependency: transitive
     description:
       name: glob
+<<<<<<< HEAD
       sha256: c3f1ee72c96f8f78935e18aa8cecced9ab132419e8625dc187e1c2408efc20de
       url: "https://pub.dev"
     source: hosted
     version: "2.1.3"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   graphs:
     dependency: transitive
     description:
       name: graphs
+<<<<<<< HEAD
       sha256: "741bbf84165310a68ff28fe9e727332eef1407342fca52759cb21ad8177bb8d0"
       url: "https://pub.dev"
     source: hosted
@@ -464,34 +682,65 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.6.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   http_multi_server:
     dependency: transitive
     description:
       name: http_multi_server
+<<<<<<< HEAD
       sha256: aa6199f908078bb1c5efb8d8638d4ae191aac11b311132c3ef48ce352fb52ef8
       url: "https://pub.dev"
     source: hosted
     version: "3.2.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "3.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   http_parser:
     dependency: transitive
     description:
       name: http_parser
+<<<<<<< HEAD
       sha256: "178d74305e7866013777bab2c3d8726205dc5a4dd935297175b19a23a2e66571"
       url: "https://pub.dev"
     source: hosted
     version: "4.1.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "4.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   io:
     dependency: transitive
     description:
       name: io
+<<<<<<< HEAD
       sha256: dfd5a80599cf0165756e3181807ed3e77daf6dd4137caaad72d0b7931597650b
       url: "https://pub.dev"
     source: hosted
     version: "1.0.5"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.0"
+  js:
+    dependency: transitive
+    description:
+      name: js
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "0.6.3"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   json_annotation:
     dependency: transitive
     description:
       name: json_annotation
+<<<<<<< HEAD
       sha256: "805fa86df56383000f640384b282ce0cb8431f1a7a2396de92fb66186d8c57df"
       url: "https://pub.dev"
     source: hosted
@@ -520,10 +769,16 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "4.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   logging:
     dependency: transitive
     description:
       name: logging
+<<<<<<< HEAD
       sha256: c8245ada5f1717ed44271ed1c26b8ce85ca3228fd2ffdb75468ab01979309d61
       url: "https://pub.dev"
     source: hosted
@@ -536,10 +791,16 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.3.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   matcher:
     dependency: transitive
     description:
       name: matcher
+<<<<<<< HEAD
       sha256: "12956d0ad8390bbcc63ca2e1469c0619946ccb52809807067a7020d57e647aa6"
       url: "https://pub.dev"
     source: hosted
@@ -552,34 +813,58 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.13.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "0.12.10"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   meta:
     dependency: transitive
     description:
       name: meta
+<<<<<<< HEAD
       sha256: "23f08335362185a5ea2ad3a4e597f1375e78bce8a040df5c600c8d3552ef2394"
       url: "https://pub.dev"
     source: hosted
     version: "1.17.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.3.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   mime:
     dependency: transitive
     description:
       name: mime
+<<<<<<< HEAD
       sha256: "41a20518f0cb1256669420fdba0cd90d21561e560ac240f26ef8322e45bb7ed6"
       url: "https://pub.dev"
     source: hosted
     version: "2.0.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   mobx:
     dependency: "direct main"
     description:
       name: mobx
+<<<<<<< HEAD
       sha256: "25ea9a3ee69243d578fb6288721d8eeb18550d0391c32f896d377d994154bff2"
       url: "https://pub.dev"
     source: hosted
     version: "2.6.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   mobx_codegen:
     dependency: "direct dev"
     description:
       name: mobx_codegen
+<<<<<<< HEAD
       sha256: "406051a76157fb0a562700110bd2bedd85c959b1cd2d3df740c706bc07539c33"
       url: "https://pub.dev"
     source: hosted
@@ -616,18 +901,30 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.1+3"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   package_config:
     dependency: transitive
     description:
       name: package_config
+<<<<<<< HEAD
       sha256: f096c55ebb7deb7e384101542bfba8c52696c1b56fca2eb62827989ef2353bbc
       url: "https://pub.dev"
     source: hosted
     version: "2.2.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   path:
     dependency: transitive
     description:
       name: path
+<<<<<<< HEAD
       sha256: "75cca69d1490965be98c73ceaea117e8a04dd21217b37b292c9ddbec0d955bc5"
       url: "https://pub.dev"
     source: hosted
@@ -656,50 +953,93 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.6.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.8.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   path_provider_linux:
     dependency: transitive
     description:
       name: path_provider_linux
+<<<<<<< HEAD
       sha256: f7a1fe3a634fe7734c8d3f2766ad746ae2a2884abe22e241a8b301bf5cac3279
       url: "https://pub.dev"
     source: hosted
     version: "2.2.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   path_provider_platform_interface:
     dependency: transitive
     description:
       name: path_provider_platform_interface
+<<<<<<< HEAD
       sha256: "88f5779f72ba699763fa3a3b06aa4bf6de76c8e5de842cf6f29e2e06476c2334"
       url: "https://pub.dev"
     source: hosted
     version: "2.1.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   path_provider_windows:
     dependency: transitive
     description:
       name: path_provider_windows
+<<<<<<< HEAD
       sha256: bd6f00dbd873bfb70d0761682da2b3a2c2fccc2b9e84c495821639601d81afe7
       url: "https://pub.dev"
     source: hosted
     version: "2.3.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.1"
+  pedantic:
+    dependency: transitive
+    description:
+      name: pedantic
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.11.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   platform:
     dependency: transitive
     description:
       name: platform
+<<<<<<< HEAD
       sha256: "5d6b1b0036a5f331ebc77c850ebc8506cbc1e9416c27e59b439f917a902a4984"
       url: "https://pub.dev"
     source: hosted
     version: "3.1.6"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "3.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   plugin_platform_interface:
     dependency: transitive
     description:
       name: plugin_platform_interface
+<<<<<<< HEAD
       sha256: "4820fbfdb9478b1ebae27888254d445073732dae3d6ea81f0b7e06d5dedc3f02"
       url: "https://pub.dev"
     source: hosted
     version: "2.1.8"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   pool:
     dependency: transitive
     description:
       name: pool
+<<<<<<< HEAD
       sha256: "978783255c543aa3586a1b3c21f6e9d720eb315376a915872c61ef8b5c20177d"
       url: "https://pub.dev"
     source: hosted
@@ -720,34 +1060,65 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.5+1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.5.0"
+  process:
+    dependency: transitive
+    description:
+      name: process
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "4.2.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   pub_semver:
     dependency: transitive
     description:
       name: pub_semver
+<<<<<<< HEAD
       sha256: "5bfcf68ca79ef689f8990d1160781b4bad40a3bd5e5218ad4076ddb7f4081585"
       url: "https://pub.dev"
     source: hosted
     version: "2.2.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   pubspec_parse:
     dependency: transitive
     description:
       name: pubspec_parse
+<<<<<<< HEAD
       sha256: "0560ba233314abbed0a48a2956f7f022cce7c3e1e73df540277da7544cad4082"
       url: "https://pub.dev"
     source: hosted
     version: "1.5.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   rxdart:
     dependency: transitive
     description:
       name: rxdart
+<<<<<<< HEAD
       sha256: "5c3004a4a8dbb94bd4bf5412a4def4acdaa12e12f269737a5751369e12d1a962"
       url: "https://pub.dev"
     source: hosted
     version: "0.28.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "0.26.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   shared_preferences:
     dependency: "direct main"
     description:
       name: shared_preferences
+<<<<<<< HEAD
       sha256: "2939ae520c9024cb197fc20dee269cd8cdbf564c8b5746374ec6cacdc5169e64"
       url: "https://pub.dev"
     source: hosted
@@ -768,71 +1139,130 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.5.6"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.5"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   shared_preferences_linux:
     dependency: transitive
     description:
       name: shared_preferences_linux
+<<<<<<< HEAD
       sha256: "580abfd40f415611503cae30adf626e6656dfb2f0cee8f465ece7b6defb40f2f"
       url: "https://pub.dev"
     source: hosted
     version: "2.4.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+  shared_preferences_macos:
+    dependency: transitive
+    description:
+      name: shared_preferences_macos
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   shared_preferences_platform_interface:
     dependency: transitive
     description:
       name: shared_preferences_platform_interface
+<<<<<<< HEAD
       sha256: "57cbf196c486bc2cf1f02b85784932c6094376284b3ad5779d1b1c6c6a816b80"
       url: "https://pub.dev"
     source: hosted
     version: "2.4.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   shared_preferences_web:
     dependency: transitive
     description:
       name: shared_preferences_web
+<<<<<<< HEAD
       sha256: c49bd060261c9a3f0ff445892695d6212ff603ef3115edbb448509d407600019
       url: "https://pub.dev"
     source: hosted
     version: "2.4.3"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   shared_preferences_windows:
     dependency: transitive
     description:
       name: shared_preferences_windows
+<<<<<<< HEAD
       sha256: "94ef0f72b2d71bc3e700e025db3710911bd51a71cefb65cc609dd0d9a982e3c1"
       url: "https://pub.dev"
     source: hosted
     version: "2.4.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   shelf:
     dependency: transitive
     description:
       name: shelf
+<<<<<<< HEAD
       sha256: e7dd780a7ffb623c57850b33f43309312fc863fb6aa3d276a754bb299839ef12
       url: "https://pub.dev"
     source: hosted
     version: "1.4.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.1.4"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   shelf_web_socket:
     dependency: transitive
     description:
       name: shelf_web_socket
+<<<<<<< HEAD
       sha256: "3632775c8e90d6c9712f883e633716432a27758216dfb61bd86a8321c0580925"
       url: "https://pub.dev"
     source: hosted
     version: "3.0.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.1"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   sky_engine:
     dependency: transitive
     description: flutter
     source: sdk
+<<<<<<< HEAD
     version: "0.0.0"
+=======
+    version: "0.0.99"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   source_gen:
     dependency: transitive
     description:
       name: source_gen
+<<<<<<< HEAD
       sha256: "1d562a3c1f713904ebbed50d2760217fd8a51ca170ac4b05b0db490699dbac17"
       url: "https://pub.dev"
     source: hosted
     version: "4.2.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   source_span:
     dependency: transitive
     description:
       name: source_span
+<<<<<<< HEAD
       sha256: "56a02f1f4cd1a2d96303c0144c93bd6d909eea6bee6bf5a0e0b685edbd4c47ab"
       url: "https://pub.dev"
     source: hosted
@@ -877,34 +1307,58 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.4.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.8.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   stack_trace:
     dependency: transitive
     description:
       name: stack_trace
+<<<<<<< HEAD
       sha256: "8b27215b45d22309b5cddda1aa2b19bdfec9df0e765f2de506401c071d38d1b1"
       url: "https://pub.dev"
     source: hosted
     version: "1.12.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.10.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   stream_channel:
     dependency: transitive
     description:
       name: stream_channel
+<<<<<<< HEAD
       sha256: "969e04c80b8bcdf826f8f16579c7b14d780458bd97f56d107d3950fdbeef059d"
       url: "https://pub.dev"
     source: hosted
     version: "2.1.4"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.1.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   stream_transform:
     dependency: transitive
     description:
       name: stream_transform
+<<<<<<< HEAD
       sha256: ad47125e588cfd37a9a7f86c7d6356dde8dfe89d071d293f80ca9e9273a33871
       url: "https://pub.dev"
     source: hosted
     version: "2.1.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   string_scanner:
     dependency: transitive
     description:
       name: string_scanner
+<<<<<<< HEAD
       sha256: "921cd31725b72fe181906c6a94d987c78e3b98c2e205b397ea399d4054872b43"
       url: "https://pub.dev"
     source: hosted
@@ -917,34 +1371,65 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.4.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.1.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   term_glyph:
     dependency: transitive
     description:
       name: term_glyph
+<<<<<<< HEAD
       sha256: "7f554798625ea768a7518313e58f83891c7f5024f88e46e7182a4558850a4b8e"
       url: "https://pub.dev"
     source: hosted
     version: "1.2.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.2.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   test_api:
     dependency: transitive
     description:
       name: test_api
+<<<<<<< HEAD
       sha256: "93167629bfc610f71560ab9312acdda4959de4df6fac7492c89ff0d3886f6636"
       url: "https://pub.dev"
     source: hosted
     version: "0.7.9"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "0.2.19"
+  timing:
+    dependency: transitive
+    description:
+      name: timing
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   triple:
     dependency: transitive
     description:
       name: triple
+<<<<<<< HEAD
       sha256: ecade2cfd2bd6860d96ece3c819a5166164eaff604a1569e253f519c5abd6f51
       url: "https://pub.dev"
     source: hosted
     version: "1.5.0+1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.2"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   typed_data:
     dependency: transitive
     description:
       name: typed_data
+<<<<<<< HEAD
       sha256: f9049c039ebfeb4cf7a7104a675823cd72dba8297f264b6637062516699fa006
       url: "https://pub.dev"
     source: hosted
@@ -957,10 +1442,16 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.5.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.3.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   vector_math:
     dependency: transitive
     description:
       name: vector_math
+<<<<<<< HEAD
       sha256: d530bd74fea330e6e364cda7a85019c434070188383e1cd8d9777ee586914c5b
       url: "https://pub.dev"
     source: hosted
@@ -973,10 +1464,16 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "15.0.2"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.1.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   watcher:
     dependency: transitive
     description:
       name: watcher
+<<<<<<< HEAD
       sha256: "1398c9f081a753f9226febe8900fce8f7d0a67163334e1c94a2438339d79d635"
       url: "https://pub.dev"
     source: hosted
@@ -997,26 +1494,51 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.1"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "1.0.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   web_socket_channel:
     dependency: transitive
     description:
       name: web_socket_channel
+<<<<<<< HEAD
       sha256: d645757fb0f4773d602444000a8131ff5d48c9e47adfe9772652dd1a4f2d45c8
       url: "https://pub.dev"
     source: hosted
     version: "3.0.3"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.1.0"
+  win32:
+    dependency: transitive
+    description:
+      name: win32
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "2.0.5"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   xdg_directories:
     dependency: transitive
     description:
       name: xdg_directories
+<<<<<<< HEAD
       sha256: "7a3f37b05d989967cdddcbb571f1ea834867ae2faa29725fd085180e0883aa15"
       url: "https://pub.dev"
     source: hosted
     version: "1.1.0"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "0.2.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
   yaml:
     dependency: transitive
     description:
       name: yaml
+<<<<<<< HEAD
       sha256: b9da305ac7c39faa3f030eccd175340f968459dae4af175130b3fc47e40d76ce
       url: "https://pub.dev"
     source: hosted
@@ -1024,3 +1546,11 @@ packages:
 sdks:
   dart: ">=3.10.8 <4.0.0"
   flutter: ">=3.38.4"
+=======
+      url: "https://pub.dartlang.org"
+    source: hosted
+    version: "3.1.0"
+sdks:
+  dart: ">=2.12.0 <3.0.0"
+  flutter: ">=1.20.0"
+>>>>>>> c446a9a (Splash / Escolha de tema)
